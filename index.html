@@ -28,8 +28,6 @@
             <a href="#"><span class="material-symbols-outlined">more_horiz</span> More</a>
         </nav>
 
-        <button>Post</button>
-
     </aside>
 
     <!-- Feed -->
@@ -46,22 +44,25 @@
 
             <div class="profile"></div>
 
-            <input
-                type="text"
-                placeholder="What's happening?">
+            <div class="tweet-input">
+                <textarea id="postInput" placeholder="What's happening?"></textarea>
+                <button id="postBtn">Post</button>
+            </div>
 
         </div>
 
-        <div class="post">
+        <div id="postsContainer">
+            <div class="post">
+                <div class="post-header">
 
-            <div class="post-header">
+                    <div class="profile small">
+                        <img src="https://pbs.twimg.com/profile_banners/330262748/1635957145/1080x360" alt="Fabrizio Romano">
+                    </div>
 
-                <div class="profile small"></div>
-
-                <div>
-                       <h4>Fabrizio Romano</h4>
-                    <span>@fabrizioromano · 5h</span>
-                </div>
+                    <div>
+                           <h4>Fabrizio Romano</h4>
+                        <span>@fabrizioromano · 5h</span>
+                    </div>
 
             </div>
 
@@ -75,11 +76,11 @@
 
 
         <div class="post">
-
             <div class="post-header">
 
-                <div class="profile small"></div>
-
+                <div class="profile small">
+                    <img src="https://pbs.twimg.com/profile_banners/301309392/1741845415/1080x360" alt="ENCA avatar">
+                </div>
                 <div>
                        <h4>ENCA</h4>
                     <span>@enca · 7h</span>
@@ -92,7 +93,7 @@
             <img src="https://pbs.twimg.com/card_img/2073408127114829824/ew6cpMJh?format=png&name=small" alt="">
 
         </div>
-
+        </div>
 
     </main>
 
@@ -104,6 +105,10 @@
             placeholder="Search"
             class="search"
         >
+
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+            <span class="material-symbols-outlined">dark_mode</span>
+        </button>
 
         <div class="card">
 
@@ -127,9 +132,26 @@
 
         </div>
 
+        <footer>
+            Terms
+ ·
+Privacy
+ ·
+Cookies
+ ·
+Accessibility
+ ·
+ Ads Info
+ ·
+
+More
+© 2026 X Corp.
+        </footer>
+
     </aside>
 
 </div>
 
+<script src="scrip.js"></script>
 </body>
 </html>
